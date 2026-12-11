@@ -1,0 +1,35 @@
+winget search Python.Python
+
+winget install -e --id Python.Python.3.9 --scope machine
+
+python --version
+pip --version
+C:\Program Files\Python39
+
+pip install --upgrade pip
+
+python trading.py
+
+pip install pyautogui
+pip install pyvda
+pip install pyperclip
+
+
+to run script in background
+pythonw traing.py
+
+pip install selenium requests schedule python-dotenv pillow
+
+pip show selenium
+
+
+chrome://version/
+C:\Users\simra\AppData\Local\Google\Chrome\User Data\Profile 1
+
+at cmd
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222 --user-data-dir="C:/Users/simra/AppData/Local/Google/Chrome/User Data" --profile-directory="Profile 1"
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222 --user-data-dir="C:/Users/simra/AppData/Local/Google/Chrome/TempSeleniumProfile"
+
+C:\Users\simra\AppData\Local\Google\Chrome\TempSeleniumProfile\Default
+
+chrome_options.add_argument("--headless=new")  # New headless mode
