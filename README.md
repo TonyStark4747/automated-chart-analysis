@@ -2,6 +2,12 @@
 
 Windows desktop automation that captures a TradingView chart, sends the image and a configurable analysis prompt to browser-based AI assistants, and repeats the workflow on a schedule.
 
+## Demo
+
+[▶️ Watch the demo video](demo.mp4)
+
+The demo shows the automated chart-capture and AI-analysis workflow in action.
+
 > **Important:** This project provides automated chart analysis only. It does not guarantee profitable trades, does not execute broker orders, and is not financial advice. AI-generated market analysis can be wrong, incomplete, delayed, or misleading. Use demo accounts and make independent decisions.
 
 ## Features
