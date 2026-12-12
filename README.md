@@ -4,9 +4,9 @@ Windows desktop automation that captures a TradingView chart, sends the image an
 
 ## Demo
 
-<video src="demo.mp4" controls width="100%">
-  Your browser does not support embedded video. [Watch the demo video](demo.mp4).
-</video>
+![Automated chart analysis demo](demo.gif)
+
+[Watch the full-quality MP4 demo](demo.mp4)
 
 The demo shows the automated chart-capture and AI-analysis workflow in action.
 
